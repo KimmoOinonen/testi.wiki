@@ -6,7 +6,7 @@ _jotain_
 
 | Otus | nimi | paino | korkeus |
 |:----:|:----:|:----:|:----:|
-| Koira | Onni | 30 kg | 53 |
+| Koira | Onni | 30 kg | 53 cm |
 
 * testi testi
 * testi testi
