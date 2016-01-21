@@ -4,6 +4,10 @@
 _jotain_
 [Tästä testi kotiin](testi_koti)
 
+| Otus | nimi | paino | korkeus |
+|:----:|:----:|:----:|:----:|
+| Koira | Onni | 30 kg | 53 |
+
 * testi testi
 * testi testi
 * testi testi
