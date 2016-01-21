@@ -1,7 +1,7 @@
 ## Welcome to the testi wiki!
 
 # Testing
-__jotain__
+_jotain_
 
 * testi testi
 * testi testi
