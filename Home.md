@@ -4,7 +4,7 @@
 _jotain_
 [Tästä testi kotiin](testi_koti)
 
-![](https://cdn.tutsplus.com/net/uploads/2013/08/github-collab-retina-preview.gif)
+![](https://d13yacurqjgara.cloudfront.net/users/8063/screenshots/873671/github_icon_vector_shape_1x.png)
 
 | Otus | nimi | paino | korkeus |
 |:----:|:----:|:----:|:----:|
